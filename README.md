@@ -25,9 +25,9 @@ A **zero-placeholder, drop-in Antigravity Agent Workflow** adapted from [stronge
   ```bash
   curl -fsSL https://raw.githubusercontent.com/Pipat99/AGENTS/main/install.py | python3
   ```
-- **Or ask Antigravity directly in your project folder:**
+- **Or paste this prompt directly into Antigravity in your project folder:**
   ```text
-  Install the Antigravity Agent Workflow into this project by running https://raw.githubusercontent.com/Pipat99/AGENTS/main/install.py (do not overwrite existing README.md, LICENSE, or .git), then run python .agents/scripts/workflow_ops.py inspect --mode full.
+  Install the Agent Workflow from https://github.com/Pipat99/AGENTS into this project using install.py (do not overwrite existing README.md, LICENSE, or .git).
   ```
 
 ---
@@ -50,9 +50,9 @@ A **zero-placeholder, drop-in Antigravity Agent Workflow** adapted from [stronge
   ```bash
   curl -fsSL https://raw.githubusercontent.com/Pipat99/AGENTS/main/install.py | python3
   ```
-- **หรือสั่ง Antigravity ในโฟลเดอร์โปรเจกต์ของคุณโดยตรง:**
+- **หรือคัดลอกข้อความนี้ไปวางในแชต Antigravity ของโปรเจกต์ได้เลย (ง่ายที่สุด):**
   ```text
-  ช่วยติดตั้ง Antigravity Agent Workflow ลงในโฟลเดอร์โปรเจกต์นี้โดยรันตัวติดตั้งจาก https://raw.githubusercontent.com/Pipat99/AGENTS/main/install.py (ห้ามเขียนทับ README.md, LICENSE หรือ .git เดิมของฉัน) เมื่อเสร็จแล้วให้รัน python .agents/scripts/workflow_ops.py inspect --mode full
+  ช่วยติดตั้ง Agent Workflow จาก https://github.com/Pipat99/AGENTS ลงในโปรเจกต์นี้ด้วย install.py (ห้ามเขียนทับ README.md, LICENSE หรือ .git เดิม)
   ```
 
 ---

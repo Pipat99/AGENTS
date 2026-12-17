@@ -2,6 +2,12 @@
 
 > **คู่มือฉบับภาษาอังกฤษ:** [MANUAL_EN.md](./MANUAL_EN.md) | **กฎหลัก:** [AGENTS.md](./AGENTS.md) | **สารบัญกฎ:** [.agents/rules/rules.md](./.agents/rules/rules.md)
 
+## 0. วิธีติดตั้งลงในโปรเจกต์อื่น (คัดลอกไปวางในแชต Antigravity)
+เปิดโฟลเดอร์โปรเจกต์ใน Antigravity แล้ววางข้อความนี้ในแชตได้เลย:
+```text
+ช่วยติดตั้ง Agent Workflow จาก https://github.com/Pipat99/AGENTS ลงในโปรเจกต์นี้ด้วย install.py (ห้ามเขียนทับ README.md, LICENSE หรือ .git เดิม)
+```
+
 ## 1. โครงสร้างระบบ
 | ชั้นระบบ | ไฟล์ / โฟลเดอร์ | หน้าที่ |
 |---|---|---|

@@ -2,6 +2,12 @@
 
 > **Thai Edition:** [MANUAL_TH.md](./MANUAL_TH.md) | **Root Contract:** [AGENTS.md](./AGENTS.md) | **Rules Index:** [.agents/rules/rules.md](./.agents/rules/rules.md)
 
+## 0. Install Into Another Project (Paste Into Antigravity Chat)
+Open your project folder in Antigravity and paste this prompt:
+```text
+Install the Agent Workflow from https://github.com/Pipat99/AGENTS into this project using install.py (do not overwrite existing README.md, LICENSE, or .git).
+```
+
 ## 1. Architecture Overview
 | Layer | Files / Folders | Purpose |
 |---|---|---|
