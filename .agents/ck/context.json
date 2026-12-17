@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.2.0",
+  "saved_at": "2026-12-17T00:00:00.000000Z",
+  "project": "AGENTS",
+  "active_objective": "Drop-in Antigravity Agent Workflow ready for use",
+  "status": "READY",
+  "key_decisions": [
+    "Zero-placeholder drop-in workflow initialized (auto-detect stack/commands, direct git diff -U1, no backup overhead)."
+  ],
+  "touched_files": [],
+  "pending_next_steps": [
+    "Open your project in Antigravity and start with /vibe <goal> or /design <topic>"
+  ]
+}
